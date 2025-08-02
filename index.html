@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Dealer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <span><i class="fa fa-envelope"></i> info@primeautohub.com</span>
+      <span><i class="fa fa-clock"></i> Mon - Sat: 8:00 - 18:00, Sunday CLOSED</span>
+    </div>
+    <div>
+      <span><i class="fa fa-phone"></i> +91 98765 43210</span>
+    </div>
+  </header>
+
+  <nav>
+    <div class="logo">PRIME AUTO HUB</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="page.html">Pages</a></li>
+      <li><a href="buy.html">Buy</a></li>
+      <li><a href="sell.html">Sell</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>THE WIND IS<br>NOT EVEN CLOSE TO US</h1>
+      <p>Explore a world of cars designed to inspire. From sleek designs and powerful engines to smart technology and luxurious comfort. We bring you the perfect blend of innovation and emotion. Find the drive that fits your lifestyle.</p>
+      <button>Discover More</button>
+    </div>
+    <div class="hero-right">
+      <img src="image/index.jpg" alt="Car Image">
+    </div>
+  </section>
+
+  <section class="search-box">
+    <select>
+      <option>Select make</option>
+    </select>
+    <select>
+      <option>Select model</option>
+    </select>
+    <select>
+      <option>Select year</option>
+    </select>
+    <select>
+      <option>Body style</option>
+    </select>
+    <select>
+      <option>Vehicle status</option>
+    </select>
+    <div>
+      <label>Price Range</label>
+      <input type="range" min="50" max="1300" value="500" id="priceRange">
+      <div class="range-value">$<span id="priceValue">500</span></div>
+    </div>
+    <button class="search-btn">Search The Vehicle</button>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <i class="fa fa-car"></i>
+      <h3>BUY A CAR</h3>
+      <p>Buy a car from us with the best price and excellent services.</p>
+    </div>
+    <div class="feature">
+      <i class="fa fa-money-bill"></i>
+      <h3>SELL MY CAR</h3>
+      <p>Sell your car easily and get the best market value instantly.</p>
+    </div>
+    <div class="feature">
+      <i class="fa fa-wrench"></i>
+      <h3>GET SERVICE</h3>
+      <p>Get expert service and maintenance for your car at our service center.</p>
+    </div>
+  </section>
+
+</body>
+</html>
